@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ujwal More | Premium Developer</title>
+  <meta name="description"
+    content="Portfolio of Ujwal More, a full-stack developer specialising in Python, Django and modern JavaScript." />
+  <meta name="theme-color" content="#030303" />
+  <link rel="canonical" href="https://theujwalmore.netlify.app/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Ujwal More" />
+  <meta property="og:title" content="Ujwal More | Full-Stack Developer" />
+  <meta property="og:description"
+    content="Full-stack developer building web applications with Python, Django and JavaScript. Open to internship, job and freelance opportunities." />
+  <meta property="og:url" content="https://theujwalmore.netlify.app/" />
+  <meta property="og:image" content="https://theujwalmore.netlify.app/images/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Ujwal More — Full-Stack Developer, Python, Django and JavaScript" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Ujwal More | Full-Stack Developer" />
+  <meta name="twitter:description"
+    content="Full-stack developer building web applications with Python, Django and JavaScript. Open to internship, job and freelance opportunities." />
+  <meta name="twitter:image" content="https://theujwalmore.netlify.app/images/og-image.jpg" />
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23a855f7'/%3E%3Cstop offset='1' stop-color='%2306b6d4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%23030303'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='24' font-weight='700' fill='url(%23g)' text-anchor='middle'%3EUM%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+  <link rel="preconnect" href="https://unpkg.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=DM+Sans:wght@400;500;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=13" />
+  <link rel="stylesheet" href="neon.css?v=13" />
+  <link rel="stylesheet" href="features.css?v=13" />
+  <!-- Deferred scripts run in order after the page is parsed.
+       script.js / neon.js guard every library, so the page still works
+       if a CDN is blocked or offline. -->
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
+  <script defer src="https://unpkg.com/lucide@1.94.0/dist/umd/lucide.min.js"></script>
+  <script defer src="script.js?v=13"></script>
+  <script defer src="neon.js?v=13"></script>
+  <script defer src="features.js?v=13"></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#home">Skip to content</a>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-outline" aria-hidden="true"></div>
+
+  <!-- Ambient Animated Background -->
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="aurora"></div>
+    <div class="aurora"></div>
+  </div>
+  <div class="noise" aria-hidden="true"></div>
+
+  <!-- Neon Canvas Particles -->
+  <canvas id="neon-canvas" aria-hidden="true"></canvas>
+
+  <!-- Mouse Glow Follower -->
+  <div class="mouse-glow" aria-hidden="true"></div>
+
+  <!-- Neon Light Streaks -->
+  <div class="neon-streaks" aria-hidden="true">
+    <div class="neon-streak"></div>
+    <div class="neon-streak"></div>
+    <div class="neon-streak"></div>
+    <div class="neon-streak"></div>
+    <div class="neon-streak"></div>
+    <div class="neon-streak"></div>
+    <div class="neon-streak"></div>
+    <div class="neon-streak"></div>
+    <div class="neon-streak"></div>
+    <div class="neon-streak"></div>
+  </div>
+
+  <!-- Floating Neon Orbs -->
+  <div class="neon-orbs" aria-hidden="true">
+    <div class="neon-orb"></div>
+    <div class="neon-orb"></div>
+    <div class="neon-orb"></div>
+    <div class="neon-orb"></div>
+  </div>
+
+  <!-- Floating Navigation Dock -->
+  <nav class="nav-dock" aria-label="Primary">
+    <a href="#home" class="nav-item active" aria-label="Home" aria-current="true">
+      <i data-lucide="home" style="width: 18px; height: 18px; margin-right: 6px;"></i>
+      <span>Home</span>
+    </a>
+    <a href="#about" class="nav-item" aria-label="About">
+      <i data-lucide="user" style="width: 18px; height: 18px; margin-right: 6px;"></i>
+      <span>About</span>
+    </a>
+    <a href="#experience" class="nav-item" aria-label="Experience">
+      <i data-lucide="building-2" style="width: 18px; height: 18px; margin-right: 6px;"></i>
+      <span>Experience</span>
+    </a>
+    <a href="#projects" class="nav-item" aria-label="Projects">
+      <i data-lucide="briefcase" style="width: 18px; height: 18px; margin-right: 6px;"></i>
+      <span>Projects</span>
+    </a>
+    <a href="#education" class="nav-item" aria-label="Education">
+      <i data-lucide="graduation-cap" style="width: 18px; height: 18px; margin-right: 6px;"></i>
+      <span>Education</span>
+    </a>
+    <a href="#certificates" class="nav-item" aria-label="Certificates">
+      <i data-lucide="award" style="width: 18px; height: 18px; margin-right: 6px;"></i>
+      <span>Certificates</span>
+    </a>
+    <a href="#contact" class="nav-item" aria-label="Contact">
+      <i data-lucide="mail" style="width: 18px; height: 18px; margin-right: 6px;"></i>
+      <span>Contact</span>
+    </a>
+  </nav>
+
+  <main>
+  <!-- Hero Section -->
+  <section class="section hero" id="home">
+    <div class="container hero-content">
+      <div class="hero-badge">Available for Work</div>
+      <h1 class="hero-title font-inter">
+        <span>Hi, I'm</span><br />
+        <span class="title-glow neon-name" style="display:inline-block; margin-bottom:0;">Ujwal More</span>
+      </h1>
+      <p class="typing-line">I build <span id="typing-text">web applications</span><span class="typing-caret" aria-hidden="true"></span></p>
+      <p>Full-stack developer working with Python, Django and modern JavaScript. I design and build clean,
+        responsive and reliable web applications — from idea to deployment.</p>
+      <p class="status-line"><strong>Currently learning</strong> advanced web development
+        <span aria-hidden="true">·</span> <strong>Looking for</strong> internship, job or freelance work</p>
+
+      <div
+        style="display: flex; gap: 1.5rem; margin-top: 2rem; flex-wrap: wrap; justify-content: center; align-items: center; position: relative; z-index: 2;">
+        <a href="#projects" class="btn btn-primary">
+          View Projects <i data-lucide="arrow-right" style="width: 18px;"></i>
+        </a>
+        <button type="button" class="btn btn-secondary" id="resume-preview-btn">
+          Preview Resume <i data-lucide="eye" style="width: 18px;"></i>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section (Bento + Timeline) -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="title-glow reveal">About Me</h2>
+
+      <!-- Bento Grid for About -->
+      <div class="bento-grid" style="margin-bottom: 6rem;">
+        <div class="bento-box reveal">
+          <div class="profile-img-container">
+            <picture>
+              <source srcset="images/profile.webp" type="image/webp" />
+              <img src="images/profile-optimized.jpg" alt="Portrait of Ujwal More" width="576" height="576"
+                loading="lazy" decoding="async"
+                onerror="this.onerror=null;this.src='https://ui-avatars.com/api/?name=Ujwal+More&amp;background=101010&amp;color=fff&amp;size=160'" />
+            </picture>
+          </div>
+        </div>
+
+        <div class="bento-box bento-large reveal">
+          <h3 class="font-inter">Who I Am</h3>
+          <p>I am a full-stack developer with hands-on experience building and deploying web applications using Python, Django, HTML, CSS and JavaScript, backed by a strong foundation in data structures, algorithms and database management. My work ranges from business websites and student platforms to AI tools and hardware projects such as drones and an agriculture robot. I care about clean interfaces, honest functionality and shipping products that real people can use.</p>
+        </div>
+
+        <div class="bento-box bento-large reveal">
+          <h3 class="font-inter">Skills</h3>
+          <div class="skill-groups">
+            <div class="skill-group">
+              <h4><i data-lucide="server" style="width:16px;height:16px;"></i> Backend</h4>
+              <div class="tech-stack"><span>Python</span><span>Django</span><span>SQL</span><span>DBMS</span><span>REST APIs</span></div>
+            </div>
+            <div class="skill-group">
+              <h4><i data-lucide="layout" style="width:16px;height:16px;"></i> Frontend</h4>
+              <div class="tech-stack"><span>JavaScript</span><span>HTML5</span><span>CSS3</span><span>Bootstrap</span><span>Responsive Design</span></div>
+            </div>
+            <div class="skill-group">
+              <h4><i data-lucide="wrench" style="width:16px;height:16px;"></i> Tools &amp; Core</h4>
+              <div class="tech-stack"><span>Git &amp; GitHub</span><span>C / C++</span><span>DSA</span><span>Netlify</span><span>Arduino</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bento-box bento-large reveal">
+          <div class="counters">
+            <div class="counter"><span class="counter-num" data-count="11">0</span><span class="counter-label">Projects built</span></div>
+            <div class="counter"><span class="counter-num" data-count="6">0</span><span class="counter-label">Certificates shown</span></div>
+            <div class="counter"><span class="counter-num" data-count="13">0</span><span class="counter-label">Certifications earned</span></div>
+            <div class="counter"><span class="counter-num" data-count="10">0</span><span class="counter-label">Technologies</span></div>
+          </div>
+        </div>
+
+        <div class="bento-box reveal">
+          <h3 class="font-inter">Location</h3>
+          <p>Nashik, Maharashtra<br />India</p>
+          <div
+            style="margin-top: 1.5rem; display: flex; align-items: center; gap: 0.5rem; color: var(--accent-1); font-weight: 600;">
+            <div
+              style="width: 8px; height: 8px; border-radius: 50%; background: var(--accent-1); box-shadow: 0 0 10px var(--accent-1); animation: pulse 2s infinite;">
+            </div>
+            Willing to Relocate
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════
+       EXPERIENCE SECTION
+       ══════════════════════════════ -->
+  <section class="section" id="experience">
+    <div class="container">
+      <h2 class="title-glow reveal">Experience</h2>
+      <p class="section-subtitle reveal">Professional experience that shaped how I build software.</p>
+
+      <div class="exp-edu-grid">
+
+        <!-- Experience Card 1 -->
+        <div class="exp-card reveal">
+          <div class="exp-card-header">
+            <div class="exp-icon-wrap" style="background: rgba(168,85,247,0.12); border-color: rgba(168,85,247,0.3);">
+              <i data-lucide="code-xml" style="width:22px;height:22px;color:#a855f7;"></i>
+            </div>
+            <div>
+              <h3 class="exp-role font-inter">Full-Stack Developer Intern</h3>
+              <div class="exp-company">Passion Software Solution, Jalgaon</div>
+            </div>
+          </div>
+          <div class="exp-meta">
+            <span class="exp-badge exp-badge-purple">
+              <i data-lucide="calendar" style="width:13px;height:13px;"></i>&nbsp;Jun 2024 – Jul 2024
+            </span>
+            <span class="exp-badge exp-badge-cyan">
+              <i data-lucide="map-pin" style="width:13px;height:13px;"></i>&nbsp;On-Site
+            </span>
+          </div>
+          <ul class="exp-bullets">
+            <li>Developed and maintained full-stack web applications using Python, Django, HTML, CSS, and JavaScript.
+            </li>
+            <li>Improved the responsiveness and usability of user-interface modules across the application.</li>
+            <li>Worked with senior developers on debugging, testing and code reviews.
+            </li>
+            <li>Completed the internship with a certificate after successfully delivering the assigned work.</li>
+          </ul>
+          <div class="exp-tags">
+            <span>Python</span><span>Django</span><span>HTML/CSS</span><span>JavaScript</span><span>Debugging</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h2 class="title-glow reveal">Projects</h2>
+      <p class="section-subtitle reveal">Selected work — live websites, AI tools and hardware builds. Select any project to see details, features and the technology used.</p>
+      <div class="project-filters reveal" role="group" aria-label="Filter projects">
+        <button type="button" class="filter-btn is-active" data-filter="all">All</button>
+        <button type="button" class="filter-btn" data-filter="web">Web Apps</button>
+        <button type="button" class="filter-btn" data-filter="ai">AI</button>
+        <button type="button" class="filter-btn" data-filter="hardware">Hardware</button>
+        <button type="button" class="filter-btn" data-filter="design">Design</button>
+      </div>
+
+
+      <article class="project-card drone-feature reveal" data-category="hardware" tabindex="0" role="button" aria-haspopup="dialog" aria-label="View details: Pluto Nano Drone workshop">
+        <div class="project-content">
+          <span class="project-icon" aria-hidden="true">🚁</span>
+          <h3 class="font-inter">Pluto Nano Drone — Build &amp; Flight Workshop</h3>
+          <div class="tech-stack">
+            <span>Drona Aviation</span><span>Pluto Nano Drone</span><span>Sensors</span><span>Flight Control</span>
+          </div>
+          <p>Hands-on drone workshop where I assembled a Pluto Nano Drone by Drona Aviation, understood its
+            components, calibrated it and flight-tested it using a mobile application — learning how stability,
+            sensors, motors and flight control work together in a real flying system.</p>
+          <div class="drone-gallery">
+            <a href="images/drone-2.webp" target="_blank" rel="noopener noreferrer" class="drone-photo drone-photo-main">
+              <img src="images/drone-2.webp" alt="Pluto Nano Drone with its mobile flight-control app" width="563" height="1000" loading="lazy" decoding="async" />
+            </a>
+            <a href="images/drone-1.webp" target="_blank" rel="noopener noreferrer" class="drone-photo">
+              <img src="images/drone-1.webp" alt="Programming and configuring the drone on a laptop" width="563" height="1000" loading="lazy" decoding="async" />
+            </a>
+          </div>
+          <p class="drone-note">Tap any photo to view it full size.</p>
+        </div>
+      </article>
+
+      <div class="projects-grid">
+        <div class="project-card reveal" data-category="web" tabindex="0" role="button" aria-haspopup="dialog" aria-label="View details: AARAM — Hostel Hosting">
+          <div class="project-content">
+            <a href="https://hostel-hosting.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-img-link">
+              <img src="images/hostel-hosting.webp" alt="AARAM hostel website welcome screen with building photo" width="1000" height="1000" loading="lazy" decoding="async" />
+            </a>
+            <h3 class="font-inter">AARAM — Hostel Hosting</h3>
+            <div class="tech-stack">
+              <span>Web App</span><span>UI Design</span><span>Hospitality</span>
+            </div>
+            <p>A complete hostel website for AARAM — “Premium Hostel for a Better Tomorrow” — showcasing rooms with
+              photos and monthly pricing, modern facilities and a safe, secure stay, with a clean interface that
+              helps students and parents explore and enquire with confidence.</p>
+            <a href="https://hostel-hosting.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-link">
+              View Live Site <i data-lucide="external-link" style="width: 14px;"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="web" tabindex="0" role="button" aria-haspopup="dialog" aria-label="View details: SasteFollowers">
+          <div class="project-content">
+            <a href="https://sastefollowers.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-img-link">
+              <img src="images/saste-followers.webp" alt="SasteFollowers website homepage" width="1200" height="784" loading="lazy" decoding="async" />
+            </a>
+            <h3 class="font-inter">SasteFollowers</h3>
+            <div class="tech-stack">
+              <span>SMM Panel</span><span>Web App</span><span>UI Design</span>
+            </div>
+            <p>A social-media marketing (SMM) panel website for Instagram and YouTube growth services, with
+              affordable service pricing, a simple choose–order–results flow, customer reviews and before/after
+              growth proof.</p>
+            <a href="https://sastefollowers.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-link">
+              View Live Site <i data-lucide="external-link" style="width: 14px;"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="web" tabindex="0" role="button" aria-haspopup="dialog" aria-label="View details: UMovies">
+          <div class="project-content">
+            <a href="https://umoviee.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-img-link">
+              <img src="images/umovies.webp" alt="UMovies movie discovery website homepage" width="1200" height="1095" loading="lazy" decoding="async" />
+            </a>
+            <h3 class="font-inter">UMovies</h3>
+            <div class="tech-stack">
+              <span>API Integration</span><span>JavaScript</span><span>UI Design</span>
+            </div>
+            <p>A movie discovery web application where visitors browse film posters, search titles and open
+              detail views, powered by a live movie-data API with a clean, cinema-style interface.</p>
+            <a href="https://umoviee.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-link">
+              View Live Site <i data-lucide="external-link" style="width: 14px;"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="design" tabindex="0" role="button" aria-haspopup="dialog" aria-label="View details: IT Department Newsletter">
+          <div class="project-content">
+            <div class="newsletter-gallery">
+              <a href="images/newsletter-1.webp" target="_blank" rel="noopener noreferrer">
+                <img src="images/newsletter-1.webp" alt="IT Department newsletter cover, January to April 2024" width="900" height="1270" loading="lazy" decoding="async" />
+              </a>
+              <a href="images/newsletter-2.webp" target="_blank" rel="noopener noreferrer">
+                <img src="images/newsletter-2.webp" alt="Newsletter expert lectures page" width="900" height="1265" loading="lazy" decoding="async" />
+              </a>
+              <a href="images/newsletter-3.webp" target="_blank" rel="noopener noreferrer">
+                <img src="images/newsletter-3.webp" alt="Newsletter web development lecture and parents meeting page" width="900" height="1266" loading="lazy" decoding="async" />
+              </a>
+              <a href="images/newsletter-4.webp" target="_blank" rel="noopener noreferrer">
+                <img src="images/newsletter-4.webp" alt="Newsletter editorial team page" width="900" height="1265" loading="lazy" decoding="async" />
+              </a>
+            </div>
+            <h3 class="font-inter">IT Department Newsletter</h3>
+            <div class="tech-stack">
+              <span>Editorial Team</span><span>Design</span><span>2024</span>
+            </div>
+            <p>Official newsletter of the Information Technology Department, Government Polytechnic Jalgaon
+              (Jan–Apr 2024). As a member of the editorial team, I helped design pages covering expert lectures,
+              the NBA accreditation visit and the parents meeting. Tap any page to read it full size.</p>
+          </div>
+        </div>
+
+
+        <div class="project-card reveal" data-category="web" tabindex="0" role="button" aria-haspopup="dialog" aria-label="View details: College Canteen">
+          <div class="project-content">
+            <a href="https://collegecanteencom.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-img-link">
+              <img src="images/college-canteen.webp" alt="College Canteen website homepage" width="1000" height="856" loading="lazy" decoding="async" />
+            </a>
+            <h3 class="font-inter">College Canteen</h3>
+            <div class="tech-stack">
+              <span>HTML</span><span>CSS</span><span>JS</span>
+            </div>
+            <p>A responsive web application for college canteen food ordering and menu management, designed to make ordering faster and simpler for students.</p>
+            <a href="https://collegecanteencom.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-link">
+              View Live Site <i data-lucide="external-link" style="width: 14px;"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="web" tabindex="0" role="button" aria-haspopup="dialog" aria-label="View details: Resume Builder">
+          <div class="project-content">
+            <a href="https://realresumebuild.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-img-link">
+              <img src="images/resume-builder.webp" alt="Resume Builder website homepage" width="1000" height="757" loading="lazy" decoding="async" />
+            </a>
+            <h3 class="font-inter">Resume Builder</h3>
+            <div class="tech-stack">
+              <span>HTML</span><span>CSS</span><span>JS</span>
+            </div>
+            <p>A web tool that creates professional, ATS-friendly resumes with downloadable output, using dynamic sections for personal details, education and skills.</p>
+            <a href="https://realresumebuild.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-link">
+              View Live Site <i data-lucide="external-link" style="width: 14px;"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="hardware" tabindex="0" role="button" aria-haspopup="dialog" aria-label="View details: Agriculture Robot">
+          <div class="project-content">
+            <span class="project-icon" aria-hidden="true">🤖</span>
+            <a href="images/agriculture-robot.webp" target="_blank" rel="noopener noreferrer" class="project-img-link">
+              <img src="images/agriculture-robot.webp" alt="Multipurpose Agriculture Robot with ultrasonic, soil and humidity sensors" style="object-position:center 62%;" width="900" height="1397" loading="lazy" decoding="async" />
+            </a>
+            <h3 class="font-inter">Agriculture Robot</h3>
+            <div class="tech-stack">
+              <span>IoT</span><span>Hardware</span><span>C++</span>
+            </div>
+            <p>Multipurpose agriculture robot using Arduino, with ultrasonic obstacle detection and soil-moisture and humidity sensing for smart farming. This work was published as a research paper in IJRPR (Volume 6, Issue 3, March 2025).</p>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="web" tabindex="0" role="button" aria-haspopup="dialog" aria-label="View details: Portfolio Showcase">
+          <div class="project-content">
+            <a href="https://theujwalmore.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-img-link">
+              <img src="images/portfolio-showcase.webp" alt="Portfolio Showcase website homepage" width="1000" height="919" loading="lazy" decoding="async" />
+            </a>
+            <h3 class="font-inter">Portfolio Showcase</h3>
+            <div class="tech-stack">
+              <span>HTML</span><span>CSS</span><span>JS</span>
+            </div>
+            <p>My personal portfolio website, presenting my projects, certificates and experience with a responsive design, smooth animations and a mobile-friendly layout.</p>
+            <a href="https://theujwalmore.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-link">
+              View Live Site <i data-lucide="external-link" style="width: 14px;"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="ai" tabindex="0" role="button" aria-haspopup="dialog" aria-label="View details: AI ChatBot">
+          <div class="project-content">
+            <a href="https://ai-ujwal.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-img-link">
+              <img src="images/ai-chatbot.webp" alt="AI ChatBot website homepage" width="1000" height="1223" loading="lazy" decoding="async" />
+            </a>
+            <h3 class="font-inter">AI ChatBot</h3>
+            <div class="tech-stack">
+              <span>API</span><span>CSS</span>
+            </div>
+            <p>A premium AI chatbot web application designed and developed by me, with a modern futuristic interface, smooth animations, a clean chat layout and professional AI SaaS styling.</p>
+            <a href="https://ai-ujwal.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-link">
+              View Live Site <i data-lucide="external-link" style="width: 14px;"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="web" tabindex="0" role="button" aria-haspopup="dialog" aria-label="View details: Study Hub">
+          <div class="project-content">
+            <a href="https://studyy-hub.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-img-link">
+              <img src="images/study-hub.webp" alt="Study Hub website homepage" width="1000" height="1139" loading="lazy" decoding="async" />
+            </a>
+            <h3 class="font-inter">Study Hub</h3>
+            <div class="tech-stack">
+              <span>HTML</span><span>CSS</span><span>JS</span>
+            </div>
+            <p>A student-focused platform for finding and purchasing academic notes, study materials and educational resources, with a clean interface and a smooth user experience.</p>
+            <a href="https://studyy-hub.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-link">
+              View Live Site <i data-lucide="external-link" style="width: 14px;"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       EDUCATION SECTION
+       ══════════════════════════════ -->
+  <section class="section" id="education">
+    <div class="container">
+      <h2 class="title-glow reveal">Education</h2>
+      <p class="section-subtitle reveal">My academic journey and the foundations behind my work.</p>
+
+      <div class="edu-timeline">
+
+        <!-- Education 1 — Current -->
+        <div class="edu-item reveal">
+          <div class="edu-timeline-marker">
+            <div class="edu-dot edu-dot-purple"></div>
+            <div class="edu-line"></div>
+          </div>
+          <div class="edu-card">
+            <div class="edu-card-top">
+              <div class="edu-icon-wrap" style="background:rgba(168,85,247,0.12);border-color:rgba(168,85,247,0.3);">
+                <i data-lucide="graduation-cap" style="width:22px;height:22px;color:#a855f7;"></i>
+              </div>
+              <div>
+                <div class="edu-period">2025 – 2028</div>
+                <div class="edu-status edu-status-active">● Currently Pursuing</div>
+              </div>
+            </div>
+            <h3 class="edu-degree font-inter">B.Tech – Electronics &amp; Telecommunication Engineering</h3>
+            <div class="edu-institution">Dr. Babasaheb Ambedkar Technological University</div>
+            <p class="edu-desc">Pursuing a Bachelor of Technology focused on electronics, telecommunication and advanced computing — building cross-disciplinary skills that bridge hardware and modern software development.
+            </p>
+            <div class="exp-tags">
+              <span>E&amp;TC</span><span>Embedded Systems</span><span>IoT</span><span>Signal Processing</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education 2 -->
+        <div class="edu-item reveal">
+          <div class="edu-timeline-marker">
+            <div class="edu-dot edu-dot-cyan"></div>
+            <div class="edu-line"></div>
+          </div>
+          <div class="edu-card">
+            <div class="edu-card-top">
+              <div class="edu-icon-wrap" style="background:rgba(6,182,212,0.12);border-color:rgba(6,182,212,0.3);">
+                <i data-lucide="book-open" style="width:22px;height:22px;color:#06b6d4;"></i>
+              </div>
+              <div>
+                <div class="edu-period">2022 – 2025</div>
+                <div class="edu-status edu-status-done">✓ Completed – First Class Distinction</div>
+              </div>
+            </div>
+            <h3 class="edu-degree font-inter">Diploma – Information Technology</h3>
+            <div class="edu-institution">Government Polytechnic, Jalgaon</div>
+            <p class="edu-desc">Graduated with First Class Distinction, with strong fundamentals in programming, data structures, algorithms and database management systems.</p>
+            <div class="exp-tags">
+              <span>Python</span><span>C/C++</span><span>DBMS</span><span>DSA</span><span>Web Dev</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education 3 — Certifications -->
+        <div class="edu-item reveal">
+          <div class="edu-timeline-marker">
+            <div class="edu-dot edu-dot-pink"></div>
+          </div>
+          <div class="edu-card">
+            <div class="edu-card-top">
+              <div class="edu-icon-wrap" style="background:rgba(236,72,153,0.12);border-color:rgba(236,72,153,0.3);">
+                <i data-lucide="award" style="width:22px;height:22px;color:#ec4899;"></i>
+              </div>
+              <div>
+                <div class="edu-period">Certifications &amp; Awards</div>
+                <div class="edu-status edu-status-done">✓ Continuously Learning</div>
+              </div>
+            </div>
+            <h3 class="edu-degree font-inter">Achievements &amp; Recognitions</h3>
+            <div class="edu-institution">Various Institutions</div>
+            <ul class="edu-achievements">
+              <li>
+                <i data-lucide="badge-check" style="width:15px;height:15px;color:#a855f7;flex-shrink:0;"></i>
+                <span><strong>Basics of Python</strong> – Infosys Springboard Certificate</span>
+              </li>
+              <li>
+                <i data-lucide="trophy" style="width:15px;height:15px;color:#f59e0b;flex-shrink:0;"></i>
+                <span><strong>Outstanding Project Award</strong> for Certificate Generator – Awarded by College
+                  Principal</span>
+              </li>
+              <li>
+                <i data-lucide="scroll" style="width:15px;height:15px;color:#06b6d4;flex-shrink:0;"></i>
+                <span><strong>Paper Presentation Certificate of Excellence</strong> – Held on Teacher's Day</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Certificates Section (from LinkedIn Licenses & Certifications) -->
+  <section class="section" id="certificates">
+    <div class="container">
+      <h2 class="title-glow reveal">Certificates</h2>
+      <p class="section-subtitle reveal">Selected licenses and certifications, ordered by future importance. Select any certificate to view it full size.</p>
+      <div class="cert-grid">
+        <article class="cert-card cert-card-img reveal">
+          <a href="images/cert-cybersecurity.webp" target="_blank" rel="noopener noreferrer" class="cert-img-link">
+            <img src="images/cert-cybersecurity.webp" alt="Introduction to Cybersecurity certificate — Cisco" width="1100" height="720" loading="lazy" decoding="async" />
+          </a>
+          <h3 class="font-inter">Introduction to Cybersecurity</h3>
+          <p class="cert-issuer">Cisco</p>
+          <div class="cert-meta"><span class="cert-date">Issued Aug 2025</span></div>
+            <a href="https://www.credly.com/badges/457a4027-5d6c-4290-bb1d-09f00dba106f/linked_in_profile" target="_blank" rel="noopener noreferrer" class="project-link">Show credential <i data-lucide="external-link" style="width: 14px;"></i></a>
+        </article>
+        <article class="cert-card cert-card-img reveal">
+          <a href="images/cert-semiconductor.webp" target="_blank" rel="noopener noreferrer" class="cert-img-link">
+            <img src="images/cert-semiconductor.webp" alt="India Semiconductor Mission certificate — Intel" width="1100" height="617" loading="lazy" decoding="async" />
+          </a>
+          <h3 class="font-inter">India Semiconductor Mission</h3>
+          <p class="cert-issuer">Intel</p>
+          <div class="cert-meta"><span class="cert-date">Issued Nov 2026</span></div>
+        </article>
+        <article class="cert-card cert-card-img reveal">
+          <a href="images/cert-drone.webp" target="_blank" rel="noopener noreferrer" class="cert-img-link">
+            <img src="images/cert-drone.webp" alt="Drone Development and Computing Networks certificate — Matoshri Institute of Technology" width="1100" height="777" loading="lazy" decoding="async" />
+          </a>
+          <h3 class="font-inter">Drone Development and Computing Networks</h3>
+          <p class="cert-issuer">Matoshri Institute of Technology · Wecan Education · Dalvik Inovex</p>
+          <div class="cert-meta"><span class="cert-date">Issued Oct 2026</span></div>
+        </article>
+
+        <article class="cert-card cert-card-img reveal">
+          <a href="images/cert-research.webp" target="_blank" rel="noopener noreferrer" class="cert-img-link">
+            <img src="images/cert-research.webp" alt="Research Paper Publication Certificate - IJRPR certificate — International Journal of Research Publication and Review (IJRPR)" width="1100" height="757" loading="lazy" decoding="async" />
+          </a>
+          <h3 class="font-inter">Research Paper Publication Certificate - IJRPR</h3>
+          <p class="cert-issuer">International Journal of Research Publication and Review (IJRPR)</p>
+          <div class="cert-meta"><span class="cert-date">Issued Mar 2025</span></div>
+            <a href="https://ijrpr.com/uploads/V6ISSUE3/IJRPR40808.pdf" target="_blank" rel="noopener noreferrer" class="project-link">Show credential <i data-lucide="external-link" style="width: 14px;"></i></a>
+        </article>
+        <article class="cert-card cert-card-img reveal">
+          <a href="images/cert-poster.webp" target="_blank" rel="noopener noreferrer" class="cert-img-link">
+            <img src="images/cert-poster.webp" alt="Poster Presentation certificate — Government Polytechnic Jalgaon" width="1100" height="803" loading="lazy" decoding="async" />
+          </a>
+          <h3 class="font-inter">Poster Presentation</h3>
+          <p class="cert-issuer">Government Polytechnic Jalgaon</p>
+          <div class="cert-meta"><span class="cert-date">Issued Sep 2023</span></div>
+        </article>
+        <article class="cert-card cert-card-img reveal">
+          <a href="images/cert-mscit.webp" target="_blank" rel="noopener noreferrer" class="cert-img-link">
+            <img src="images/cert-mscit.webp" alt="Maharashtra State Certificate in Information Technology (MS-CIT) certificate — Maharashtra Knowledge Corporation Limited (MKCL)" width="1000" height="1394" loading="lazy" decoding="async" />
+          </a>
+          <h3 class="font-inter">Maharashtra State Certificate in Information Technology (MS-CIT)</h3>
+          <p class="cert-issuer">Maharashtra Knowledge Corporation Limited (MKCL)</p>
+          <div class="cert-meta"><span class="cert-date">Issued Aug 2022</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Contact Section -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="contact-wrapper reveal">
+        <div class="contact-grid">
+
+          <div class="contact-info">
+            <h2 class="font-inter">Let’s work<br />together on something <span
+                style="background: var(--accent-grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">amazing.</span>
+            </h2>
+            <p>I am currently open to internship, job and freelance opportunities. If you have a role, a project or a question, send a message — I usually reply within a day.</p>
+
+            <div style="margin-top: 2rem;">
+              <div class="contact-item">
+                <i data-lucide="phone"></i>
+                <a href="tel:+919405192321">+91 9405192321</a>
+              </div>
+              <div class="contact-item">
+                <i data-lucide="mail"></i>
+                <a href="mailto:moreujwal948@gmail.com">moreujwal948@gmail.com</a>
+              </div>
+              <div class="contact-item">
+                <i data-lucide="map-pin"></i>
+                <span>Nashik, Maharashtra, India</span>
+              </div>
+            </div>
+
+            <div class="contact-actions">
+              <button type="button" class="btn btn-secondary btn-small" id="copy-email-btn">
+                <i data-lucide="copy" style="width:16px;"></i> Copy Email
+              </button>
+              <a class="btn btn-secondary btn-small" href="https://wa.me/919405192321?text=Hi%20Ujwal%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20discuss%20an%20opportunity."
+                 target="_blank" rel="noopener noreferrer">
+                <i data-lucide="message-circle" style="width:16px;"></i> WhatsApp Me
+              </a>
+            </div>
+
+            <div class="social-links">
+              <a href="https://github.com/ujwalmore" target="_blank" rel="noopener noreferrer" class="social-link" title="GitHub" aria-label="GitHub (opens in a new tab)">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="M15 22v-4a4.8 4.8 0 0 0-1-3.02c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A4.8 4.8 0 0 0 8 18v4">
+                  </path>
+                  <path d="M12 22v-4"></path>
+                </svg>
+              </a>
+              <a href="https://www.linkedin.com/in/ujwal-more-85127b294" target="_blank" rel="noopener noreferrer" class="social-link"
+                title="LinkedIn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect x="2" y="9" width="4" height="12"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+              </a>
+              <a href="https://www.instagram.com/realujwalmore" target="_blank" rel="noopener noreferrer" class="social-link" title="Instagram" aria-label="Instagram (opens in a new tab)">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form" action="https://formspree.io/f/xdkzvnwq" method="POST">
+            <div class="input-group">
+              <label class="sr-only" for="contact-name">Name</label>
+              <input id="contact-name" type="text" name="name" placeholder="Name" autocomplete="name" required />
+            </div>
+            <div class="input-group">
+              <label class="sr-only" for="contact-email">Email address</label>
+              <input id="contact-email" type="email" name="email" placeholder="Email Address" autocomplete="email" required />
+            </div>
+            <div class="input-group">
+              <label class="sr-only" for="contact-message">Project details or message</label>
+              <textarea id="contact-message" name="message" placeholder="Project Details or Message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="align-self: flex-start;">
+              Send Message <i data-lucide="send" style="width: 16px;"></i>
+            </button>
+            <p class="form-success" id="form-success" role="status" hidden>
+              Thank you — your message has been sent. I will get back to you soon.
+            </p>
+          </form>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">UM</div>
+          <h3 class="font-inter">Ujwal More</h3>
+          <p>Full-stack developer building web applications, AI tools and hardware projects with Python, Django and modern JavaScript.</p>
+          <p class="footer-status"><span class="status-dot" aria-hidden="true"></span> Open to internship, job and freelance work</p>
+        </div>
+        <nav class="footer-col" aria-label="Footer navigation">
+          <h4>Explore</h4>
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#education">Education</a>
+          <a href="#certificates">Certificates</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="footer-col">
+          <h4>Featured Projects</h4>
+          <a href="https://hostel-hosting.netlify.app/" target="_blank" rel="noopener noreferrer">AARAM — Hostel Hosting</a>
+          <a href="https://sastefollowers.netlify.app/" target="_blank" rel="noopener noreferrer">SasteFollowers</a>
+          <a href="https://umoviee.netlify.app/" target="_blank" rel="noopener noreferrer">UMovies</a>
+          <a href="https://ai-ujwal.netlify.app/" target="_blank" rel="noopener noreferrer">AI ChatBot</a>
+          <a href="https://studyy-hub.netlify.app/" target="_blank" rel="noopener noreferrer">Study Hub</a>
+        </div>
+        <div class="footer-col">
+          <h4>Get in Touch</h4>
+          <a href="mailto:moreujwal948@gmail.com">moreujwal948@gmail.com</a>
+          <a href="tel:+919405192321">+91 9405192321</a>
+          <a href="https://wa.me/919405192321" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <span>Nashik, Maharashtra, India</span>
+          <div class="footer-socials">
+            <a href="https://github.com/ujwalmore" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
+            <a href="https://www.linkedin.com/in/ujwal-more-85127b294" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
+            <a href="https://www.instagram.com/realujwalmore" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="current-year">2026</span> Ujwal More. Designed and built with
+          <i data-lucide="heart" style="width:14px;height:14px;color:var(--accent-1);margin:0 2px;"></i>
+          — fast, responsive and accessible.</p>
+        <a href="#home" class="footer-top-link">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+
+
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+
+  <button type="button" id="back-to-top" aria-label="Back to top">
+    <i data-lucide="arrow-up" style="width:20px;height:20px;"></i>
+  </button>
+
+  <div class="modal-backdrop" id="project-modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button type="button" class="modal-close" data-close aria-label="Close project details">×</button>
+      <div class="modal-media" id="modal-media"></div>
+      <h3 class="font-inter" id="modal-title"></h3>
+      <div class="tech-stack" id="modal-tech"></div>
+      <p id="modal-desc"></p>
+      <h4 class="modal-subtitle">Key features</h4>
+      <ul class="modal-features" id="modal-features"></ul>
+      <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-small" id="modal-link" hidden>
+        View Live Site <i data-lucide="external-link" style="width:16px;"></i>
+      </a>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="resume-modal" hidden>
+    <div class="modal-card modal-card-wide" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title">
+      <button type="button" class="modal-close" data-close aria-label="Close resume preview">×</button>
+      <h3 class="font-inter" id="resume-modal-title">Resume — Ujwal More</h3>
+      <iframe class="resume-frame" id="resume-frame" title="Ujwal More resume preview"></iframe>
+      <div class="modal-actions">
+        <a href="Ujwal_More_Resume.pdf" class="btn btn-primary btn-small" download="Ujwal_More_Resume.pdf">
+          Download Resume <i data-lucide="download" style="width:16px;"></i>
+        </a>
+        <a href="Ujwal_More_Resume.pdf" class="btn btn-secondary btn-small" target="_blank" rel="noopener noreferrer">
+          Open Full Size <i data-lucide="external-link" style="width:16px;"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="chatbot" id="chatbot">
+    <button type="button" class="chatbot-toggle" id="chatbot-toggle" aria-expanded="false" aria-controls="chatbot-panel">
+      <i data-lucide="message-circle" style="width:20px;height:20px;"></i>
+      <span>Ask about Ujwal</span>
+    </button>
+    <div class="chatbot-panel" id="chatbot-panel" hidden>
+      <div class="chatbot-header">
+        <strong>Ask about Ujwal</strong>
+        <button type="button" class="chatbot-close" id="chatbot-close" aria-label="Close chat">×</button>
+      </div>
+      <div class="chatbot-messages" id="chatbot-messages" aria-live="polite"></div>
+      <div class="chatbot-chips">
+        <button type="button" data-q="What are his skills?">Skills</button>
+        <button type="button" data-q="Show his projects">Projects</button>
+        <button type="button" data-q="Is he open to work?">Open to work?</button>
+        <button type="button" data-q="How can I contact him?">Contact</button>
+        <button type="button" data-q="What is his education?">Education</button>
+        <button type="button" data-q="What certificates does he have?">Certificates</button>
+        <button type="button" data-q="What is his experience?">Experience</button>
+        <button type="button" data-q="Tell me about the drone project">Drone project</button>
+        <button type="button" data-q="Where is he based?">Location</button>
+        <button type="button" data-q="Can I see his resume?">Resume</button>
+      </div>
+      <form class="chatbot-form" id="chatbot-form">
+        <label class="sr-only" for="chatbot-input">Ask a question about Ujwal</label>
+        <input id="chatbot-input" type="text" placeholder="Ask about skills, projects, hiring…" autocomplete="off" />
+        <button type="submit" aria-label="Send question"><i data-lucide="send" style="width:16px;height:16px;"></i></button>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+</body>
+
+</html>

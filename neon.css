@@ -1,0 +1,999 @@
+/* ══════════════════════════════════════════════════
+   NEON.CSS — Ultra Premium Cyberpunk Neon Layer
+   Portfolio: Ujwal More
+   ══════════════════════════════════════════════════ */
+
+/* ── Neon Variables ── */
+:root {
+  --neon-purple: #a855f7;
+  --neon-cyan:   #06b6d4;
+  --neon-pink:   #ec4899;
+  --neon-blue:   #3b82f6;
+}
+
+/* ════════════════════════════════════
+   1. NEON SCROLLBAR
+   ════════════════════════════════════ */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #030303; }
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, var(--neon-purple), var(--neon-cyan), var(--neon-pink));
+  border-radius: 99px;
+  box-shadow: 0 0 8px var(--neon-purple), 0 0 14px var(--neon-cyan);
+}
+
+/* ════════════════════════════════════
+   2. NEON PARTICLE CANVAS
+   ════════════════════════════════════ */
+#neon-canvas {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.55;
+}
+
+/* ════════════════════════════════════
+   3. MOUSE GLOW FOLLOWER
+   ════════════════════════════════════ */
+.mouse-glow {
+  position: fixed;
+  width: 380px;
+  height: 380px;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+  top: 0; left: 0;
+  will-change: transform;
+  background: radial-gradient(circle, rgba(168,85,247,0.07) 0%, rgba(6,182,212,0.04) 45%, transparent 70%);
+  mix-blend-mode: screen;
+  transition: opacity 0.4s;
+}
+
+/* ════════════════════════════════════
+   4. ENHANCED CURSOR — Neon Aura
+   ════════════════════════════════════ */
+.cursor-dot {
+  background: var(--neon-purple) !important;
+  width: 8px !important;
+  height: 8px !important;
+  box-shadow: 0 0 6px var(--neon-purple), 0 0 14px var(--neon-cyan), 0 0 24px var(--neon-purple);
+}
+.cursor-outline {
+  border-color: rgba(168,85,247,0.55) !important;
+  box-shadow: 0 0 12px rgba(168,85,247,0.25), inset 0 0 8px rgba(168,85,247,0.06);
+}
+.cursor-outline.hover {
+  border-color: var(--neon-cyan) !important;
+  box-shadow: 0 0 22px rgba(6,182,212,0.6), 0 0 44px rgba(6,182,212,0.25) !important;
+  background-color: rgba(6,182,212,0.05) !important;
+}
+
+/* ════════════════════════════════════
+   5. NEON LIGHT STREAKS
+   ════════════════════════════════════ */
+.neon-streaks {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.neon-streak {
+  position: absolute;
+  width: 1.5px;
+  height: 90px;
+  border-radius: 99px;
+  opacity: 0;
+  animation: streakFall linear infinite;
+}
+.neon-streak:nth-child(1)  { left:8%;  background:linear-gradient(to bottom,transparent,var(--neon-purple),transparent); animation-duration:3.2s; animation-delay:0s; }
+.neon-streak:nth-child(2)  { left:18%; background:linear-gradient(to bottom,transparent,var(--neon-cyan),transparent);   animation-duration:4.1s; animation-delay:1.3s; }
+.neon-streak:nth-child(3)  { left:29%; background:linear-gradient(to bottom,transparent,var(--neon-pink),transparent);   animation-duration:2.7s; animation-delay:0.6s; }
+.neon-streak:nth-child(4)  { left:43%; background:linear-gradient(to bottom,transparent,var(--neon-blue),transparent);   animation-duration:3.8s; animation-delay:2.1s; }
+.neon-streak:nth-child(5)  { left:57%; background:linear-gradient(to bottom,transparent,var(--neon-purple),transparent); animation-duration:2.9s; animation-delay:0.4s; }
+.neon-streak:nth-child(6)  { left:68%; background:linear-gradient(to bottom,transparent,var(--neon-cyan),transparent);   animation-duration:4.4s; animation-delay:1.7s; }
+.neon-streak:nth-child(7)  { left:79%; background:linear-gradient(to bottom,transparent,var(--neon-pink),transparent);   animation-duration:3.0s; animation-delay:0.9s; }
+.neon-streak:nth-child(8)  { left:91%; background:linear-gradient(to bottom,transparent,var(--neon-blue),transparent);   animation-duration:2.5s; animation-delay:1.1s; }
+.neon-streak:nth-child(9)  { left:4%;  background:linear-gradient(to bottom,transparent,var(--neon-cyan),transparent);   animation-duration:3.6s; animation-delay:2.5s; }
+.neon-streak:nth-child(10) { left:95%; background:linear-gradient(to bottom,transparent,var(--neon-purple),transparent); animation-duration:2.2s; animation-delay:0.2s; }
+
+@keyframes streakFall {
+  0%   { top: -100px; opacity: 0; }
+  8%   { opacity: 1; }
+  90%  { opacity: 0.8; }
+  100% { top: 110vh; opacity: 0; }
+}
+
+/* ════════════════════════════════════
+   6. FLOATING NEON ORBS
+   ════════════════════════════════════ */
+.neon-orbs {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.neon-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(70px);
+  mix-blend-mode: screen;
+  animation: orbDrift ease-in-out infinite alternate;
+}
+.neon-orb:nth-child(1) { width:260px;height:260px; background:rgba(168,85,247,0.10); top:10%;left:80%;  animation-duration:18s; }
+.neon-orb:nth-child(2) { width:200px;height:200px; background:rgba(6,182,212,0.09);  top:60%;left:5%;   animation-duration:22s; animation-delay:-8s; }
+.neon-orb:nth-child(3) { width:180px;height:180px; background:rgba(236,72,153,0.08); top:80%;left:60%;  animation-duration:16s; animation-delay:-4s; }
+.neon-orb:nth-child(4) { width:140px;height:140px; background:rgba(59,130,246,0.07); top:30%;left:45%;  animation-duration:25s; animation-delay:-12s;}
+@keyframes orbDrift {
+  0%   { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(30px, 20px) scale(1.12); }
+}
+
+/* ════════════════════════════════════
+   7. HERO AMBIENT GLOW
+   ════════════════════════════════════ */
+.hero {
+  position: relative;
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(780px, 100vw); height: 480px;
+  background: radial-gradient(ellipse, rgba(168,85,247,0.09) 0%, rgba(6,182,212,0.05) 45%, transparent 70%);
+  filter: blur(55px);
+  pointer-events: none;
+  z-index: 0;
+  animation: heroAmbient 7s ease-in-out infinite alternate;
+}
+@keyframes heroAmbient {
+  0%   { opacity:0.6; transform:translate(-50%,-50%) scale(1); }
+  100% { opacity:1;   transform:translate(-50%,-50%) scale(1.18); }
+}
+
+/* ════════════════════════════════════
+   8. HERO BADGE — Shimmer
+   ════════════════════════════════════ */
+.hero-badge {
+  border-color: rgba(168,85,247,0.4) !important;
+  box-shadow: 0 0 10px rgba(168,85,247,0.12), inset 0 0 10px rgba(168,85,247,0.04) !important;
+  color: rgba(200,160,255,0.9) !important;
+  position: relative;
+  overflow: hidden;
+}
+.hero-badge::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(105deg, transparent 30%, rgba(168,85,247,0.25) 50%, transparent 70%);
+  transform: translateX(-100%);
+  animation: badgeShimmer 3.5s ease-in-out infinite;
+}
+@keyframes badgeShimmer {
+  0%   { transform: translateX(-100%); }
+  50%  { transform: translateX(100%); }
+  100% { transform: translateX(100%); }
+}
+
+/* ════════════════════════════════════
+   9. NEON NAME — Animated Gradient Text
+   ════════════════════════════════════ */
+.neon-name {
+  background: linear-gradient(135deg, var(--neon-purple), var(--neon-cyan), var(--neon-pink), var(--neon-blue), var(--neon-purple)) !important;
+  background-size: 300% 300% !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  animation: neonGradShift 5s ease infinite, neonNamePulse 3.5s ease-in-out infinite alternate;
+  filter: none !important;
+}
+@keyframes neonGradShift {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+@keyframes neonNamePulse {
+  0%   { filter: drop-shadow(0 0 8px rgba(168,85,247,0.5)) drop-shadow(0 0 20px rgba(6,182,212,0.25)); }
+  100% { filter: drop-shadow(0 0 20px rgba(168,85,247,0.9)) drop-shadow(0 0 40px rgba(6,182,212,0.55)) drop-shadow(0 0 60px rgba(236,72,153,0.3)); }
+}
+
+/* ════════════════════════════════════
+   10. SECTION HEADINGS — Neon Glow
+   ════════════════════════════════════ */
+.title-glow {
+  animation: headingGlow 4s ease-in-out infinite alternate;
+}
+@keyframes headingGlow {
+  0%   { filter: drop-shadow(0 0 8px rgba(168,85,247,0.35)) drop-shadow(0 0 18px rgba(59,130,246,0.2)); }
+  100% { filter: drop-shadow(0 0 18px rgba(168,85,247,0.75)) drop-shadow(0 0 36px rgba(59,130,246,0.4)) drop-shadow(0 0 55px rgba(6,182,212,0.2)); }
+}
+.title-glow:hover {
+  animation: neonFlicker 0.08s steps(1) 4, headingGlow 4s ease-in-out infinite alternate;
+}
+@keyframes neonFlicker {
+  0%,100% { opacity:1; }
+  50%      { opacity:0.7; }
+}
+
+/* ════════════════════════════════════
+   11. NAV DOCK — Neon Glow + Active Pulse
+   ════════════════════════════════════ */
+.nav-dock {
+  border-color: rgba(168,85,247,0.2) !important;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.5), 0 0 20px rgba(168,85,247,0.08), 0 0 40px rgba(6,182,212,0.04) !important;
+}
+.nav-item.active {
+  background: rgba(168,85,247,0.15) !important;
+  color: #c084fc !important;
+  animation: navPulse 2.2s ease-in-out infinite;
+}
+@keyframes navPulse {
+  0%,100% { box-shadow: 0 0 8px rgba(168,85,247,0.3),  inset 0 0 8px rgba(168,85,247,0.05); }
+  50%      { box-shadow: 0 0 18px rgba(168,85,247,0.55), inset 0 0 14px rgba(168,85,247,0.09); }
+}
+.nav-item:hover {
+  box-shadow: 0 0 12px rgba(168,85,247,0.2), inset 0 0 8px rgba(168,85,247,0.03);
+}
+
+/* ════════════════════════════════════
+   12. PROJECT CARDS — Neon Border Glow
+   ════════════════════════════════════ */
+.project-card:hover {
+  border-color: rgba(168,85,247,0.5) !important;
+  box-shadow: 0 0 18px rgba(168,85,247,0.18), 0 0 40px rgba(6,182,212,0.08), 0 25px 50px rgba(0,0,0,0.5) !important;
+}
+.project-card:nth-child(2):hover { border-color: rgba(6,182,212,0.5) !important;  box-shadow: 0 0 18px rgba(6,182,212,0.18),  0 0 40px rgba(6,182,212,0.08),  0 25px 50px rgba(0,0,0,0.5) !important; }
+.project-card:nth-child(3):hover { border-color: rgba(236,72,153,0.5) !important; box-shadow: 0 0 18px rgba(236,72,153,0.18), 0 0 40px rgba(236,72,153,0.08), 0 25px 50px rgba(0,0,0,0.5) !important; }
+.project-card:nth-child(4):hover { border-color: rgba(59,130,246,0.5) !important; box-shadow: 0 0 18px rgba(59,130,246,0.18), 0 0 40px rgba(59,130,246,0.08), 0 25px 50px rgba(0,0,0,0.5) !important; }
+.project-card:nth-child(5):hover { border-color: rgba(168,85,247,0.5) !important; }
+.project-card:nth-child(6):hover { border-color: rgba(6,182,212,0.5) !important; }
+.project-card:nth-child(7):hover { border-color: rgba(236,72,153,0.5) !important; }
+.project-card:nth-child(8):hover { border-color: rgba(59,130,246,0.5) !important; }
+
+/* Neon bottom reflection on card */
+.project-card::after {
+  content: '';
+  position: absolute;
+  bottom: -1px; left: 10%; width: 80%; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--neon-purple), var(--neon-cyan), transparent);
+  opacity: 0;
+  transition: opacity 0.4s;
+  filter: blur(2px);
+}
+.project-card:hover::after { opacity: 1; }
+
+/* ════════════════════════════════════
+   13. BUTTONS — Neon Hover Glow
+   ════════════════════════════════════ */
+.btn-primary:hover {
+  box-shadow: 0 0 20px rgba(255,255,255,0.3), 0 0 40px rgba(168,85,247,0.25), 0 15px 30px rgba(168,85,247,0.2) !important;
+}
+/* Neon under-glow reflection */
+.btn-primary {
+  position: relative;
+}
+.btn-primary::after {
+  content: '';
+  position: absolute;
+  bottom: 2px; left: 15%; width: 70%; height: 8px;
+  background: linear-gradient(90deg, transparent, rgba(168,85,247,0.5), rgba(6,182,212,0.5), transparent);
+  border-radius: 50%;
+  filter: blur(8px);
+  opacity: 0;
+  transition: opacity 0.35s;
+}
+.btn-primary:hover::after { opacity: 0.8; }
+
+.btn-secondary:hover {
+  border-color: rgba(168,85,247,0.7) !important;
+  box-shadow: 0 0 14px rgba(168,85,247,0.28), 0 0 30px rgba(168,85,247,0.12), inset 0 0 12px rgba(168,85,247,0.05) !important;
+  color: #c084fc !important;
+}
+
+/* ════════════════════════════════════
+   14. BENTO BOXES — Neon Glass
+   ════════════════════════════════════ */
+.bento-box:hover {
+  border-color: rgba(168,85,247,0.32) !important;
+  box-shadow: 0 0 14px rgba(168,85,247,0.1), 0 0 28px rgba(6,182,212,0.05), inset 0 0 18px rgba(168,85,247,0.03) !important;
+}
+
+/* ════════════════════════════════════
+   15. TIMELINE — Neon Line + Dots
+   ════════════════════════════════════ */
+.timeline::before {
+  background: linear-gradient(to bottom, var(--neon-purple), var(--neon-cyan), var(--neon-pink)) !important;
+  box-shadow: 0 0 8px rgba(168,85,247,0.5), 0 0 16px rgba(6,182,212,0.25) !important;
+}
+.timeline-dot {
+  border-color: var(--neon-purple) !important;
+  animation: dotPulse 2.2s ease-in-out infinite !important;
+}
+@keyframes dotPulse {
+  0%,100% { box-shadow: 0 0 8px var(--neon-purple), 0 0 16px rgba(168,85,247,0.45); }
+  50%      { box-shadow: 0 0 16px var(--neon-purple), 0 0 32px rgba(168,85,247,0.65), 0 0 48px rgba(6,182,212,0.2); }
+}
+
+/* ════════════════════════════════════
+   16. CONTACT — Neon Form + Inputs
+   ════════════════════════════════════ */
+.contact-wrapper {
+  border-color: rgba(168,85,247,0.18) !important;
+  box-shadow: 0 0 30px rgba(168,85,247,0.05), 0 0 60px rgba(6,182,212,0.03), inset 0 0 40px rgba(168,85,247,0.02) !important;
+}
+.input-group input:focus,
+.input-group textarea:focus {
+  border-color: var(--neon-purple) !important;
+  box-shadow: 0 0 10px rgba(168,85,247,0.22), 0 0 22px rgba(168,85,247,0.1), inset 0 0 10px rgba(168,85,247,0.03) !important;
+}
+
+/* ════════════════════════════════════
+   17. SOCIAL LINKS — Neon Hover
+   ════════════════════════════════════ */
+.social-link:hover {
+  background: var(--neon-purple) !important;
+  border-color: var(--neon-purple) !important;
+  box-shadow: 0 0 16px var(--neon-purple), 0 0 32px rgba(168,85,247,0.4) !important;
+}
+
+/* ════════════════════════════════════
+   18. PROJECT LINK — Neon Underline
+   ════════════════════════════════════ */
+.project-link:hover {
+  color: var(--neon-cyan) !important;
+  border-color: var(--neon-cyan) !important;
+  text-shadow: 0 0 8px rgba(6,182,212,0.6);
+}
+
+/* ════════════════════════════════════
+   19. FOOTER — Subtle Neon
+   ════════════════════════════════════ */
+footer {
+  border-top-color: rgba(168,85,247,0.12) !important;
+  box-shadow: 0 -1px 20px rgba(168,85,247,0.04);
+}
+
+/* ════════════════════════════════════
+   20. SECTION SUBTITLE
+   ════════════════════════════════════ */
+.section-subtitle {
+  text-align: center;
+  color: rgba(200,200,220,0.55);
+  font-size: 1.05rem;
+  max-width: 560px;
+  margin: -1.5rem auto 3.5rem;
+  line-height: 1.7;
+}
+
+/* ════════════════════════════════════
+   21. EXPERIENCE SECTION CARDS
+   ════════════════════════════════════ */
+.exp-edu-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.exp-card {
+  position: relative;
+  background: rgba(15, 12, 28, 0.75);
+  border: 1px solid rgba(168, 85, 247, 0.2);
+  border-radius: 20px;
+  padding: 2.2rem;
+  backdrop-filter: blur(14px);
+  transition: border-color 0.35s, box-shadow 0.35s, transform 0.35s;
+  overflow: hidden;
+}
+.exp-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 20px;
+  background: linear-gradient(135deg, rgba(168,85,247,0.04) 0%, transparent 60%);
+  pointer-events: none;
+}
+.exp-card > *, .edu-card > * { position: relative; z-index: 1; }
+.exp-card:hover {
+  border-color: rgba(168, 85, 247, 0.5);
+  box-shadow: 0 0 24px rgba(168,85,247,0.14), 0 0 55px rgba(6,182,212,0.07), 0 20px 50px rgba(0,0,0,0.55);
+  transform: translateY(-4px);
+}
+
+/* Glowing top bar */
+.exp-card::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 12%; right: 12%;
+  height: 1.5px;
+  background: linear-gradient(90deg, transparent, var(--neon-purple), var(--neon-cyan), transparent);
+  opacity: 0;
+  transition: opacity 0.35s;
+  filter: blur(1.5px);
+}
+.exp-card:hover::after { opacity: 1; }
+
+.exp-card-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.2rem;
+  margin-bottom: 1.1rem;
+}
+
+.exp-icon-wrap {
+  width: 52px;
+  height: 52px;
+  min-width: 52px;
+  border-radius: 14px;
+  border: 1px solid;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: box-shadow 0.3s;
+}
+.exp-card:hover .exp-icon-wrap {
+  box-shadow: 0 0 18px rgba(168,85,247,0.35);
+}
+
+.exp-role {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #e8e0ff;
+  margin: 0 0 0.25rem;
+}
+.exp-company {
+  font-size: 0.88rem;
+  color: rgba(168,85,247,0.8);
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+.exp-meta {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.3rem;
+}
+
+.exp-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.3rem 0.85rem;
+  border-radius: 99px;
+  letter-spacing: 0.03em;
+}
+.exp-badge-purple {
+  background: rgba(168,85,247,0.1);
+  color: #c084fc;
+  border: 1px solid rgba(168,85,247,0.3);
+}
+.exp-badge-cyan {
+  background: rgba(6,182,212,0.1);
+  color: #67e8f9;
+  border: 1px solid rgba(6,182,212,0.3);
+}
+
+.exp-bullets {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+.exp-bullets li {
+  position: relative;
+  padding-left: 1.3rem;
+  font-size: 0.92rem;
+  color: rgba(210,205,230,0.8);
+  line-height: 1.65;
+}
+.exp-bullets li::before {
+  content: '▸';
+  position: absolute;
+  left: 0;
+  color: var(--neon-purple);
+  font-size: 0.8rem;
+  top: 0.05em;
+}
+
+.exp-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.exp-tags span {
+  font-size: 0.73rem;
+  font-weight: 600;
+  padding: 0.25rem 0.7rem;
+  border-radius: 99px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.1);
+  color: rgba(210,205,230,0.7);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  transition: border-color 0.25s, color 0.25s;
+}
+.exp-card:hover .exp-tags span {
+  border-color: rgba(168,85,247,0.3);
+  color: rgba(192,132,252,0.85);
+}
+
+/* ════════════════════════════════════
+   22. EDUCATION SECTION TIMELINE
+   ════════════════════════════════════ */
+.edu-timeline {
+  max-width: 860px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.edu-item {
+  display: flex;
+  gap: 0;
+  align-items: stretch;
+}
+
+.edu-timeline-marker {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 1.7rem;
+  margin-right: 2rem;
+  flex-shrink: 0;
+}
+
+.edu-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 2.5px solid;
+  background: #0a0a12;
+  position: relative;
+  z-index: 2;
+  flex-shrink: 0;
+}
+.edu-dot-purple { border-color: var(--neon-purple); box-shadow: 0 0 10px rgba(168,85,247,0.7), 0 0 22px rgba(168,85,247,0.35); animation: dotPulse 2.2s ease-in-out infinite; }
+.edu-dot-cyan   { border-color: var(--neon-cyan);   box-shadow: 0 0 10px rgba(6,182,212,0.7),   0 0 22px rgba(6,182,212,0.35);   animation: dotPulse 2.6s ease-in-out infinite; }
+.edu-dot-pink   { border-color: var(--neon-pink);   box-shadow: 0 0 10px rgba(236,72,153,0.7),  0 0 22px rgba(236,72,153,0.35);  animation: dotPulse 2.0s ease-in-out infinite; }
+
+.edu-line {
+  width: 2px;
+  flex: 1;
+  min-height: 60px;
+  background: linear-gradient(to bottom, rgba(168,85,247,0.55), rgba(6,182,212,0.2), transparent);
+  margin-top: 4px;
+}
+
+.edu-card {
+  flex: 1;
+  background: rgba(15, 12, 28, 0.75);
+  border: 1px solid rgba(168, 85, 247, 0.15);
+  border-radius: 20px;
+  padding: 2rem;
+  margin-bottom: 2.5rem;
+  backdrop-filter: blur(14px);
+  transition: border-color 0.35s, box-shadow 0.35s, transform 0.35s;
+  overflow: hidden;
+  position: relative;
+}
+.edu-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 20px;
+  background: linear-gradient(135deg, rgba(168,85,247,0.03) 0%, transparent 55%);
+  pointer-events: none;
+}
+.edu-card:hover {
+  border-color: rgba(168, 85, 247, 0.4);
+  box-shadow: 0 0 20px rgba(168,85,247,0.12), 0 20px 45px rgba(0,0,0,0.5);
+  transform: translateY(-3px);
+}
+
+.edu-card-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+.edu-icon-wrap {
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  border-radius: 12px;
+  border: 1px solid;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.edu-period {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: rgba(168,85,247,0.9);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 0.3rem;
+}
+
+.edu-status {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+.edu-status-active {
+  color: #a3e635;
+  text-shadow: 0 0 8px rgba(163,230,53,0.5);
+}
+.edu-status-done {
+  color: rgba(6,182,212,0.85);
+}
+
+.edu-degree {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #e8e0ff;
+  margin: 0 0 0.3rem;
+  line-height: 1.35;
+}
+
+.edu-institution {
+  font-size: 0.86rem;
+  color: rgba(168,85,247,0.75);
+  font-weight: 500;
+  margin-bottom: 0.85rem;
+}
+
+.edu-desc {
+  font-size: 0.9rem;
+  color: rgba(210,205,230,0.78);
+  line-height: 1.65;
+  margin-bottom: 1rem;
+}
+
+.edu-achievements {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.edu-achievements li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  font-size: 0.9rem;
+  color: rgba(210,205,230,0.82);
+  line-height: 1.55;
+}
+.edu-achievements li strong {
+  color: #e8e0ff;
+}
+
+/* ════════════════════════════════════
+   23. MOBILE — Disable heavy effects
+   ════════════════════════════════════ */
+@media (max-width: 768px) {
+  .neon-streaks,
+  .neon-orbs,
+  #neon-canvas,
+  .mouse-glow { display: none !important; }
+  .hero::before { width: 100%; }
+  .neon-name { animation: neonGradShift 6s ease infinite; }
+
+  .edu-timeline-marker { margin-right: 1rem; }
+  .edu-period { font-size: 0.72rem; }
+  .edu-card { padding: 1.4rem; }
+  .exp-card { padding: 1.4rem; }
+  .exp-card-header { flex-direction: column; gap: 0.8rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .neon-streaks, .neon-orbs, .mouse-glow, #neon-canvas { display: none !important; }
+  .neon-name, .title-glow, .hero-badge::after, .nav-item.active,
+  .edu-dot, .timeline-dot { animation: none !important; }
+}
+
+/* ══════════════════════════════════════════════════
+   24. iOS / TOUCH "LITE" MODE — crash fix
+   Safari on iPhone shows "A problem repeatedly occurred" when a page
+   stacks many backdrop-filter blurs over fixed, animated, blurred
+   layers: WebKit runs out of compositing memory and kills the tab.
+   On touch devices we keep the same colours and layout, but swap
+   every live blur for a near-opaque background and stop the
+   infinite filter/glow animations.
+   ══════════════════════════════════════════════════ */
+@media (max-width: 820px), (pointer: coarse) {
+  /* No live backdrop blur anywhere */
+  *, *::before, *::after {
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+
+  /* Fixed full-screen grain layer forces whole-viewport compositing */
+  .noise { display: none !important; }
+
+  /* Aurora: keep the soft radial colour, drop the 90px blur + motion */
+  .aurora {
+    filter: none !important;
+    animation: none !important;
+    opacity: 0.7;
+  }
+
+  /* Hero glow: static, unblurred */
+  .hero::before {
+    filter: none !important;
+    animation: none !important;
+  }
+
+  /* Headings/name: static gradient, no animated drop-shadow filters */
+  .title-glow,
+  .neon-name {
+    animation: none !important;
+    filter: none !important;
+  }
+  .title-glow:hover { animation: none !important; }
+
+  /* Profile glow and icon shadows */
+  .profile-img-container::after { display: none !important; }
+  .project-icon { filter: none !important; }
+
+  /* Stop infinite shimmer/pulse animations */
+  .hero-badge::after { display: none !important; }
+  .nav-item.active,
+  .edu-dot,
+  .timeline-dot { animation: none !important; }
+
+  /* Near-opaque surfaces replace the glass blur (same look, no cost) */
+  .nav-dock { background: rgba(15, 15, 17, 0.94) !important; }
+  .hero-badge { background: rgba(20, 16, 32, 0.9) !important; }
+  .btn-secondary { background: rgba(28, 24, 42, 0.92) !important; }
+  .bento-box,
+  .project-card,
+  .contact-wrapper { background: rgba(16, 14, 26, 0.94) !important; }
+  .exp-card,
+  .edu-card { background: rgba(18, 14, 32, 0.96) !important; }
+
+  /* Flat cards: no 3D layers held in memory */
+  .project-card {
+    transform-style: flat;
+    will-change: auto;
+  }
+  .project-content { transform: none; }
+}
+
+/* ══════════════════════════════════════════════════
+   25. CALMER NEON ON DESKTOP
+   Same identity, lower intensity: background effects sit back so
+   headings, cards and text are what the eye lands on first.
+   ══════════════════════════════════════════════════ */
+#neon-canvas { opacity: 0.28; }
+.noise { opacity: 0.012; }
+.aurora { opacity: 0.55; }
+.neon-streaks { opacity: 0.35; }
+.neon-orbs { opacity: 0.45; }
+.mouse-glow { opacity: 0.55; }
+.hero::before { opacity: 0.55; }
+
+.title-glow { animation: headingGlowCalm 8s ease-in-out infinite alternate; }
+@keyframes headingGlowCalm {
+  0%   { filter: drop-shadow(0 0 5px rgba(168,85,247,0.22)); }
+  100% { filter: drop-shadow(0 0 11px rgba(168,85,247,0.4)) drop-shadow(0 0 22px rgba(6,182,212,0.16)); }
+}
+.title-glow:hover { animation: headingGlowCalm 8s ease-in-out infinite alternate; }
+
+.neon-name { animation: neonGradShift 9s ease infinite, neonNamePulseCalm 7s ease-in-out infinite alternate; }
+@keyframes neonNamePulseCalm {
+  0%   { filter: drop-shadow(0 0 5px rgba(168,85,247,0.35)); }
+  100% { filter: drop-shadow(0 0 12px rgba(168,85,247,0.55)) drop-shadow(0 0 24px rgba(6,182,212,0.28)); }
+}
+
+.hero-badge::after { animation-duration: 7s; }
+.nav-item.active { animation-duration: 4.5s; }
+
+/* Softer card hover glow */
+.project-card:hover,
+.project-card:nth-child(2):hover,
+.project-card:nth-child(3):hover,
+.project-card:nth-child(4):hover {
+  box-shadow: 0 0 12px rgba(168,85,247,0.12), 0 18px 40px rgba(0,0,0,0.45) !important;
+}
+.bento-box:hover {
+  box-shadow: 0 0 10px rgba(168,85,247,0.07), inset 0 0 14px rgba(168,85,247,0.02) !important;
+}
+
+/* Currently learning / looking for line */
+.status-line {
+  font-size: 0.98rem !important;
+  color: rgba(210, 205, 230, 0.82) !important;
+  border: 1px solid rgba(168, 85, 247, 0.28);
+  background: rgba(20, 16, 36, 0.55);
+  border-radius: 999px;
+  padding: 0.55rem 1.15rem;
+  max-width: 92vw;
+}
+.status-line strong { color: #c084fc; font-weight: 700; }
+.profile-img-container picture { display: contents; }
+@media (max-width: 768px) {
+  .status-line { border-radius: 18px; text-align: center; line-height: 1.55; }
+}
+
+/* ══════════════════════════════════════════════════
+   26. DRONE FEATURE + CERTIFICATES
+   ══════════════════════════════════════════════════ */
+.drone-feature { margin-bottom: 2rem; }
+.drone-gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.85rem;
+  margin-top: 1.5rem;
+}
+.drone-photo {
+  display: block;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(168, 85, 247, 0.25);
+  aspect-ratio: 4 / 3;
+}
+.drone-photo-main {
+  grid-column: span 2;
+  grid-row: span 2;
+  aspect-ratio: auto;
+  min-height: 320px;
+}
+.drone-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.45s var(--ease-out);
+}
+.drone-photo:hover img { transform: scale(1.04); }
+.drone-note {
+  margin: 0.9rem 0 0 !important;
+  font-size: 0.85rem;
+  color: rgba(200, 200, 220, 0.55) !important;
+}
+@media (max-width: 768px) {
+  .drone-gallery { grid-template-columns: repeat(2, 1fr); }
+  .drone-photo-main { grid-column: span 2; min-height: 260px; }
+}
+
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  gap: 1.4rem;
+}
+.cert-card {
+  background: rgba(15, 12, 28, 0.75);
+  border: 1px solid rgba(168, 85, 247, 0.18);
+  border-radius: 20px;
+  padding: 1.6rem;
+  backdrop-filter: blur(14px);
+  transition: border-color 0.35s, transform 0.35s;
+}
+.cert-card:hover {
+  border-color: rgba(168, 85, 247, 0.45);
+  transform: translateY(-3px);
+}
+.cert-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #c084fc;
+  background: rgba(168, 85, 247, 0.12);
+  border: 1px solid rgba(168, 85, 247, 0.3);
+  margin-bottom: 1rem;
+}
+.cert-card h3 { font-size: 1.08rem; line-height: 1.4; margin-bottom: 0.4rem; }
+.cert-issuer { color: rgba(210, 205, 230, 0.78); font-size: 0.92rem; line-height: 1.55; }
+.cert-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.9rem 0 0.4rem;
+}
+.cert-date, .cert-id {
+  font-size: 0.76rem;
+  font-weight: 600;
+  padding: 0.28rem 0.75rem;
+  border-radius: 99px;
+  background: rgba(168, 85, 247, 0.1);
+  color: #c084fc;
+  border: 1px solid rgba(168, 85, 247, 0.28);
+}
+.cert-id {
+  background: rgba(6, 182, 212, 0.08);
+  color: #67e8f9;
+  border-color: rgba(6, 182, 212, 0.28);
+}
+.cert-card .project-link { margin-top: 0.7rem; }
+
+/* Certificate image cards + 2-photo drone gallery */
+.cert-card-img { padding: 1.1rem; }
+.cert-img-link {
+  display: block;
+  border-radius: 14px;
+  overflow: hidden;
+  margin-bottom: 1.1rem;
+  border: 1px solid rgba(168, 85, 247, 0.22);
+}
+.cert-img-link img {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform 0.45s var(--ease-out);
+}
+.cert-img-link:hover img { transform: scale(1.03); }
+.drone-gallery { grid-template-columns: 1fr 1fr; }
+.drone-photo-main { grid-column: auto; grid-row: auto; aspect-ratio: 4 / 3; min-height: 0; }
+@media (max-width: 560px) {
+  .drone-gallery { grid-template-columns: 1fr; }
+}
+
+/* Project images + newsletter gallery */
+.project-img-link {
+  display: block;
+  border-radius: 14px;
+  overflow: hidden;
+  margin-bottom: 1.1rem;
+  border: 1px solid rgba(168, 85, 247, 0.22);
+  aspect-ratio: 16 / 10;
+}
+.project-img-link img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+  transition: transform 0.45s var(--ease-out);
+}
+.project-img-link:hover img { transform: scale(1.03); }
+.newsletter-gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.55rem;
+  margin-bottom: 1.1rem;
+}
+.newsletter-gallery a {
+  display: block;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid rgba(168, 85, 247, 0.22);
+  aspect-ratio: 3 / 4.2;
+}
+.newsletter-gallery img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+  transition: transform 0.45s var(--ease-out);
+}
+.newsletter-gallery a:hover img { transform: scale(1.05); }
+
+/* v6: every image fully visible (no cropping) */
+.project-img-link, .drone-photo, .newsletter-gallery a, .cert-img-link {
+  background: rgba(8, 6, 18, 0.85);
+}
+.project-img-link img, .drone-photo img, .newsletter-gallery img {
+  object-fit: contain;
+  object-position: center;
+}
+.cert-img-link img { object-fit: contain; }
+
