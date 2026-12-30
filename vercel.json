@@ -1,0 +1,4 @@
+{
+  "buildCommand": "cat resume-parts/part*.txt | base64 -d > Ujwal_More_Resume.pdf",
+  "outputDirectory": "."
+}
